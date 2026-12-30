@@ -30,10 +30,17 @@ In your yaml, there are the options "total_yarnballs" and "yarnball_percent_to_e
 
 # Playing the Game
 1- Download the .apworld file from the releases page. You can also download the .yaml if you don't want to generate it, and/or the save0.dat file if you want a completed save file. You'll also need a copy of Super Puzzled Cat.
+
 2- Double click on the .apworld file or move it to custom_worlds in the Archipelago directory.
+
 3- Go to the Archipelago Launcher and click "Generate Template Options". You should see a file "Manual_SuperPuzzledCat.yaml" generated in Players -> Templates.
+
 4- Give the host your .apworld and your .yaml.
+
 5- Generate the game by selecting "Generate" on the Archipelago Launcher.
+
 6- If you don't have a Save File ready, copy the save0.dat file to C:\Users\[Your username]\AppData\Roaming\Super Puzzled Cat\76561198148616910 if you are on windows and on steam. Make a copy of your current save0.dat file if you care about it.
+
 7- Open up the Manual Client and connect to the multiworld. You should see all of the options under Super Puzzled Cat after being connected.
+
 8- Open up Super Puzzled Cat through Steam, and you should be good to go!
