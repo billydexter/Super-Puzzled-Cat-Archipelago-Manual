@@ -1,0 +1,20 @@
+{
+    "Collectible": {
+        "hidden": true
+    },
+    "Secret Level": {
+        "hidden": true
+    },
+    "Freestanding": {
+        "hidden": true
+    },
+    "Hidden": {
+        "hidden": true
+    },
+    "Total Yarnballs": {
+        "yaml_option": ["total_yarnballs"]
+    },
+    "Hard_Logic": {
+        "yaml_option": ["hard_mode"]
+    }
+}

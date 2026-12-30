@@ -1,0 +1,722 @@
+[
+	{
+		"count": 150,
+		"name": "Pink Yarnball",
+		"category": ["Yarnball"],
+		"progression": true
+	},
+	{
+		"count": 1,
+		"name": "Save States",
+		"category": ["Save States"],
+		"progression": true
+	},
+	{
+		"count": 1,
+		"name": "Jetpack",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Gum",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Ghost",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Bomb",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Cat Transform",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Uppercat",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Lightboots",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Heavy Metal",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Lantern",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Key",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Gun",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Teleport",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Duplicat",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Wings",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Parachute",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Shooting Star",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Flip Gravity",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Anchor",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Fish Launcher",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Sled",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Magic Wand",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Back in Time Juice",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Sticky Paw",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Double Jump",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Wall Jump",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Dash Attack",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Immunity Frames",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Malice Coins",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Jump Pickup",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Record Cat",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Save State Pickup",
+		"category": ["Gadget"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Grasslands Unlock",
+		"category": ["World Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Forest Unlock",
+		"category": ["World Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Caves Unlock",
+		"category": ["World Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Mountains Unlock",
+		"category": ["World Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Sky Unlock",
+		"category": ["World Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Gallery Unlock",
+		"category": ["World Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Space Unlock",
+		"category": ["World Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Infinity Unlock",
+		"category": ["World Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Hell Unlock",
+		"category": ["World Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Binoculars",
+		"category": ["Catshop Item"],
+		"useful": true
+	},
+	{
+		"count":1,
+		"name": "Clock",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Mirror",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Nightmare Mode",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Fish Radar",
+		"category": ["Catshop Item"],
+		"useful": true
+	},
+	{
+		"count":1,
+		"name": "God Mode",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Replay Ghost",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Meow",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Swirly Glasses",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Bookmark",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "The Soundtrack",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Challenge Ghosts",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Dehydration",
+		"category": ["Catshop Item"],
+		"useful": true
+	},
+	{
+		"count":1,
+		"name": "Gold Ribbon",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Moonwalk",
+		"category": ["Catshop Item"],
+		"useful": true
+	},
+	{
+		"count":1,
+		"name": "Cat Game",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Weather Wand",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Fishing Gear",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Camera",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Airship",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Cellphone",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Old Memories",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Play Dead",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Neutron Star",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Dream Machine",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Dark Matter",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Dolly",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Book of Wailing Shadows",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Play as Malice Cat",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Cosmic Mind",
+		"category": ["Catshop Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Supreme Evil",
+		"category": ["Catshop Item"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Clear Conscience",
+		"category": ["Catshop Item", "Hard Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Laser Pointer",
+		"category": ["Black Meowrket Item"],
+		"useful": true
+	},
+	{
+		"count":1,
+		"name": "Star Fragment",
+		"category": ["Black Meowrket Item"],
+		"useful": true
+	},
+	{
+		"count":1,
+		"name": "Medal Detector",
+		"category": ["Black Meowrket Item"],
+		"useful": true
+	},
+	{
+		"count":1,
+		"name": "Reality Replay",
+		"category": ["Black Meowrket Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Magician's Map",
+		"category": ["Black Meowrket Item"],
+		"useful": true
+	},
+	{
+		"count":1,
+		"name": "Address Book",
+		"category": ["Black Meowrket Item"],
+		"useful": true
+	},
+	{
+		"count":1,
+		"name": "Mailing List",
+		"category": ["Black Meowrket Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Dev Tools",
+		"category": ["Black Meowrket Item"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Green Soda",
+		"category": ["Vending Machine Palette"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Black Soda",
+		"category": ["Vending Machine Palette"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "White Soda",
+		"category": ["Vending Machine Palette"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Opposite Day Soda",
+		"category": ["Vending Machine Palette"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Cotton Candy Soda",
+		"category": ["Vending Machine Palette"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Lost Soul Soda",
+		"category": ["Vending Machine Palette"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Blonde Soda",
+		"category": ["Vending Machine Palette"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Stardust Soda",
+		"category": ["Vending Machine Palette"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Splatter Paint Soda",
+		"category": ["Vending Machine Palette"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Gold Soda",
+		"category": ["Vending Machine Palette"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Grasslands Postcard",
+		"category": ["Postcard"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Forest Postcard",
+		"category": ["Postcard"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Caves Postcard",
+		"category": ["Postcard"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Mountains Postcard",
+		"category": ["Postcard"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Sky Postcard",
+		"category": ["Postcard"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Gallery Postcard",
+		"category": ["Postcard"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Space Postcard",
+		"category": ["Postcard"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Infinity Postcard",
+		"category": ["Postcard"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Hell Postcard",
+		"category": ["Postcard"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Dream Postcard",
+		"category": ["Postcard"],
+		"filler": true
+	},
+	{
+		"count":1,
+		"name": "Haunted Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Jungle Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Malice Cat (Level) Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Speedy Sledding Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Fireworks Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Hall of Artifacts Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Deep Space Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Event Horizon Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Limbo Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Lust Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Gluttony Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Greed Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Anger Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Heresy Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Violence Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Fraud Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Treachery Unlock",
+		"category": ["Extra Level Unlock"],
+		"progression": true
+	},
+	{
+		"count":1,
+		"name": "Enlightenment Achieved",
+		"category": ["Goal Item"],
+		"progression": true
+	}
+]

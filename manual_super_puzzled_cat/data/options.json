@@ -1,0 +1,26 @@
+{
+    "user": {
+        "total_yarnballs": {
+            "display_name": "Total Pink Yarnballs",
+            "description": "The total amount of Pink Yarnballs in the multiworld.",
+            "type": "Range",
+            "range_start": 25,
+            "range_end": 150,
+            "default": 100
+        },
+        "yarnball_percent_to_enlightenment": {
+            "display_name": "Percentage of Pink Yarnballs to unlock Enlightenment",
+            "description": "The percentage of Pink Yarnballs in the multiworld that you need to collect to unlock Enlightenment.",
+            "type": "Range",
+            "range_start": 40,
+            "range_end": 90,
+            "default": 75
+        },
+        "hard_mode": {
+            "display_name": "Hard Logic",
+            "description": "Whether harder-than-needed tricks may be in logic to find checks.",
+            "type": "Toggle",
+            "default": false
+        }
+    }
+}

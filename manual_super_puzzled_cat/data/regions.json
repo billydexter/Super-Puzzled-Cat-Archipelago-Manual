@@ -1,0 +1,56 @@
+{
+	"World Map": {
+		"connects_to": ["Catshop", "Grasslands", "Forest", "Caves", "Mountains", "Sky",
+			"Gallery", "Space", "Infinity", "Enlightenment", "Hell", "Dream World"],
+		"requires": [],
+		"starting": true
+	},
+	"Catshop": {
+		"connects_to": [],
+		"requires": []
+	},
+	"Grasslands": {
+		"connects_to": [],
+		"requires": ["Grasslands Unlock"]
+	},
+	"Forest": {
+		"connects_to": [],
+		"requires": ["Forest Unlock"]
+	},
+	"Caves": {
+		"connects_to": [],
+		"requires": ["Caves Unlock"]
+	},
+	"Mountains": {
+		"connects_to": [],
+		"requires": ["Mountains Unlock"]
+	},
+	"Sky": {
+		"connects_to": [],
+		"requires": ["Sky Unlock"]
+	},
+	"Gallery": {
+		"connects_to": [],
+		"requires": ["Gallery Unlock"]
+	},
+	"Space": {
+		"connects_to": [],
+		"requires": ["Space Unlock"]
+	},
+	"Infinity": {
+		"connects_to": [],
+		"requires": ["Infinity Unlock"]
+	},
+	"Enlightenment": {
+		"connects_to": [],
+		"requires": "{OptionCountPercent(@Yarnball, yarnball_percent_to_enlightenment)}"
+	},
+	"Hell": {
+		"connects_to": [],
+		"requires": ["Hell Unlock"]
+	},
+	"Dream World": {
+		"connects_to": [],
+		"requires": ["Dream Machine"]
+	}
+}

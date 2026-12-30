@@ -1,0 +1,33 @@
+{
+	"game": "SuperPuzzledCat",
+	"creator": "TheOneAndOnlyNate2",
+	"filler_item_name": "Play Meow Sound Effect",
+	"starting_items": [
+		{
+			"items": [
+				"Grasslands Unlock",
+				"Forest Unlock"
+			],
+			"random": 1
+		},
+		{
+			"items": [
+				"Limbo Unlock",
+				"Lust Unlock",
+				"Gluttony Unlock",
+				"Greed Unlock",
+				"Anger Unlock",
+				"Heresy Unlock",
+				"Violence Unlock",
+				"Fraud Unlock",
+				"Treachery Unlock"
+			],
+			"random": 1
+		},
+		{
+			"items": [
+				"Save States"
+			]
+		}
+	]
+}

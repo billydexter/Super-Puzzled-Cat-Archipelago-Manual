@@ -1,0 +1,2206 @@
+[
+	{
+		"name": "Grasslands - Super Puzzled Cat - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": []
+	},
+	{
+		"name": "Grasslands - Super Puzzled Cat - Fish",
+		"region": "Grasslands",
+		"category": ["Collectible", "Fish", "Grasslands"],
+		"requires": []
+	},
+	{
+		"name": "Grasslands - Super Puzzled Cat - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": []
+	},
+	{
+		"name": "Grasslands - Unfair - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": []
+	},
+	{
+		"name": "Grasslands - Evil - Hell Key",
+		"region": "Grasslands",
+		"category": ["Collectible", "Grasslands"],
+		"requires": "|Nightmare Mode|"
+	},
+	{
+		"name": "Grasslands - A Jetpack - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Jetpack|"
+	},
+	{
+		"name": "Grasslands - A Jetpack - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Jetpack|"
+	},
+	{
+		"name": "Grasslands - Bounce Around - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Gum|"
+	},
+	{
+		"name": "Grasslands - Bounce Around - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Gum|"
+	},
+	{
+		"name": "Grasslands - Water Escape - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Jetpack|"
+	},
+	{
+		"name": "Grasslands - Water Escape - Clock",
+		"region": "Grasslands",
+		"category": ["Collectible", "Shop Item Unlock", "Grasslands"],
+		"requires": "|Jetpack|"
+	},
+	{
+		"name": "Grasslands - Water Escape - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Jetpack|"
+	},
+	{
+		"name": "Grasslands - Water Escape - Black Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Black Yarnball", "Grasslands"],
+		"requires": "|Jetpack|"
+	},
+	{
+		"name": "Grasslands - Cat Ghost - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Gum| AND |Ghost|"
+	},
+	{
+		"name": "Grasslands - Cat Ghost - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Gum| AND |Ghost|"
+	},
+	{
+		"name": "Grasslands - Rubberized Jetpack - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Gum| AND |Jetpack|"
+	},
+	{
+		"name": "Grasslands - Rubberized Jetpack - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Gum| AND |Jetpack|"
+	},
+	{
+		"name": "Grasslands - Bombercat - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Ghost| AND |Bomb|"
+	},
+	{
+		"name": "Grasslands - Bombercat - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Ghost| AND |Bomb|"
+	},
+	{
+		"name": "Grasslands - It's right up there - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Ghost| AND |Jetpack|"
+	},
+	{
+		"name": "Grasslands - It's right up there - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Ghost| AND |Jetpack|"
+	},
+	{
+		"name": "Grasslands - Cat turns into a cat - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Cat Transform|"
+	},
+	{
+		"name": "Grasslands - Cat turns into a cat - Fish",
+		"region": "Grasslands",
+		"category": ["Collectible", "Fish", "Grasslands"],
+		"requires": "|Cat Transform|"
+	},
+	{
+		"name": "Grasslands - Cat turns into a cat - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Cat Transform|"
+	},
+	{
+		"name": "Grasslands - Ghost Fortress - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Cat Transform| AND |Ghost| AND |Jetpack|"
+	},
+	{
+		"name": "Grasslands - Ghost Fortress - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Cat Transform| AND |Ghost| AND |Jetpack|"
+	},
+	{
+		"name": "Grasslands - Ghost Fortress - Fish",
+		"region": "Grasslands",
+		"category": ["Collectible", "Fish", "Grasslands"],
+		"requires": "|Cat Transform| AND |Ghost| AND |Jetpack|"
+	},
+	{
+		"name": "Grasslands - Ghost Fortress - Postcard",
+		"region": "Grasslands",
+		"category": ["Collectible", "Postcard", "Grasslands"],
+		"requires": "|Cat Transform| AND |Ghost| AND |Jetpack| AND |Gum|"
+	},
+	{
+		"name": "Grasslands - Uppercat - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Jetpack| AND |Uppercat|"
+	},
+	{
+		"name": "Grasslands - Lightboots - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Lightboots|"
+	},
+	{
+		"name": "Grasslands - Lightboots - Fish 1",
+		"region": "Grasslands",
+		"category": ["Collectible", "Fish", "Grasslands"],
+		"requires": "|Lightboots|"
+	},
+	{
+		"name": "Grasslands - Lightboots - Fish 2",
+		"region": "Grasslands",
+		"category": ["Collectible", "Fish", "Grasslands"],
+		"requires": "|Lightboots|"
+	},
+	{
+		"name": "Grasslands - Lightboots - Fish 3",
+		"region": "Grasslands",
+		"category": ["Collectible", "Fish", "Grasslands"],
+		"requires": "|Lightboots|"
+	},
+	{
+		"name": "Grasslands - Lightboots - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Lightboots|"
+	},
+	{
+		"name": "Grasslands - Explosions 101 - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Grasslands - Explosions 101 - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Bomb| AND |Jetpack| AND |Uppercat|"
+	},
+	{
+		"name": "Grasslands - Explosions 101 - Vending Machine",
+		"region": "Grasslands",
+		"category": ["Collectible", "Vending Machine", "Grasslands"],
+		"requires": "|Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Grasslands - Running On Air - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Cat Transform| AND |Gum|"
+	},
+	{
+		"name": "Grasslands - Running On Air - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands"],
+		"requires": "|Cat Transform| AND |Gum|"
+	},
+	{
+		"name": "Grasslands - Running On Air - Black Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Black Yarnball", "Grasslands"],
+		"requires": "|Cat Transform| AND |Save States| AND |Gum|"
+	},
+	{
+		"name": "Grasslands - Heavy Metal - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands"],
+		"requires": "|Jetpack| AND |Heavy Metal|"
+	},
+	{
+		"name": "Grasslands - Heavy Metal - Star",
+		"region": "Grasslands",
+		"category": ["Collectible", "Star", "Grasslands"],
+		"requires": "|Jetpack| AND |Heavy Metal|"
+	},
+	{
+		"name": "Grasslands - Haunted - Pink Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Pink Yarnball", "Grasslands", "Extra Level"],
+		"requires": "|Haunted Unlock| AND |Lantern| AND |Gum| AND |Jetpack| AND |Bomb| AND |Cat Transform| AND |Lightboots|"
+	},
+	{
+		"name": "Grasslands - Haunted - Coin",
+		"region": "Grasslands",
+		"category": ["Collectible", "Coin", "Grasslands", "Extra Level"],
+		"requires": "|Haunted Unlock| AND |Lantern| AND |Gum| AND |Jetpack| AND |Bomb| AND |Cat Transform| AND |Lightboots|"
+	},
+	{
+		"name": "Grasslands - Haunted - Black Yarnball",
+		"region": "Grasslands",
+		"category": ["Collectible", "Black Yarnball", "Grasslands", "Extra Level"],
+		"requires": "|Haunted Unlock| AND |Lantern| AND |Play Dead| AND |Duplicat| AND |Magic Wand| AND |Bomb| AND |Lightboots| AND |Shooting Star| AND |Key|"
+	},
+	{
+		"name": "Forest - Spooky Steps - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Ghost| AND |Lightboots|"
+	},
+	{
+		"name": "Forest - Spooky Steps - Vending Machine",
+		"region": "Forest",
+		"category": ["Collectible", "Vending Machine", "Forest"],
+		"requires": "|Ghost|"
+	},
+	{
+		"name": "Forest - Spooky Steps - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Ghost| AND |Lightboots|"
+	},
+	{
+		"name": "Forest - Springs - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": []
+	},
+	{
+		"name": "Forest - Springs - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": []
+	},
+	{
+		"name": "Forest - Shooting Range - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Gun|"
+	},
+	{
+		"name": "Forest - Shooting Range - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Gun|"
+	},
+	{
+		"name": "Forest - Crumbling - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Bomb|"
+	},
+	{
+		"name": "Forest - Crumbling - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Bomb|"
+	},
+	{
+		"name": "Forest - Crumbling - Fish 1",
+		"region": "Forest",
+		"category": ["Collectible", "Fish", "Forest"],
+		"requires": "|Bomb|"
+	},
+	{
+		"name": "Forest - Crumbling - Fish 2",
+		"region": "Forest",
+		"category": ["Collectible", "Fish", "Forest"],
+		"requires": "|Bomb|"
+	},
+	{
+		"name": "Forest - Fishing - Normal",
+		"region": "Forest",
+		"category": ["Collectible", "Fishing", "Forest"],
+		"requires": "|Fishing Gear|"
+	},
+	{
+		"name": "Forest - Fishing - Nightmare Mode",
+		"region": "Forest",
+		"category": ["Collectible", "Fishing", "Forest"],
+		"requires": "|Fishing Gear| AND |Nightmare Mode|"
+	},
+	{
+		"name": "Forest - Locked Down - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Key| AND |Jetpack|"
+	},
+	{
+		"name": "Forest - Locked Down - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Key| AND |Jetpack|"
+	},
+	{
+		"name": "Forest - Locked Down - Meow",
+		"region": "Forest",
+		"category": ["Collectible", "Shop Item Unlock", "Forest"],
+		"requires": "|Key| AND |Jetpack|"
+	},
+	{
+		"name": "Forest - Locked Down - Fish",
+		"region": "Forest",
+		"category": ["Collectible", "Shop Item Unlock", "Forest"],
+		"requires": "|Key| AND |Jetpack|"
+	},
+	{
+		"name": "Forest - Spooky Setup - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Teleport| AND |Bomb| AND |Ghost|"
+	},
+	{
+		"name": "Forest - Spooky Setup - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Teleport| AND |Bomb| AND |Ghost|"
+	},
+	{
+		"name": "Forest - Rubber Bullets - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Gun| AND |Gum|"
+	},
+	{
+		"name": "Forest - Rubber Bullets - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Gun| AND |Gum|"
+	},
+	{
+		"name": "Forest - Double Trouble - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Duplicat| AND |Bomb| AND |Uppercat|"
+	},
+	{
+		"name": "Forest - Catfall - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Lightboots| AND |Bomb|"
+	},
+	{
+		"name": "Forest - Catfall - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Lightboots| AND |Bomb|"
+	},
+	{
+		"name": "Forest - Catfall - Black Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Black Yarnball", "Forest"],
+		"requires": "|Lightboots|"
+	},
+	{
+		"name": "Forest - Wings and Things - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Wings|"
+	},
+	{
+		"name": "Forest - Wings and Things - Fish 1",
+		"region": "Forest",
+		"category": ["Collectible", "Fish", "Forest"],
+		"requires": "|Wings|"
+	},
+	{
+		"name": "Forest - Wings and Things - Fish 2",
+		"region": "Forest",
+		"category": ["Collectible", "Fish", "Forest"],
+		"requires": "|Wings|"
+	},
+	{
+		"name": "Forest - Wings and Things - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Wings|"
+	},
+	{
+		"name": "Forest - Wings and Things - Black Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Black Yarnball", "Forest"],
+		"requires": "|Wings| AND |Save States|"
+	},
+	{
+		"name": "Forest - Death Defying - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Teleport|"
+	},
+	{
+		"name": "Forest - Death Defying - Fish",
+		"region": "Forest",
+		"category": ["Collectible", "Fish", "Forest"],
+		"requires": "|Teleport|"
+	},
+	{
+		"name": "Forest - Death Defying - Postcard",
+		"region": "Forest",
+		"category": ["Collectible", "Postcard", "Forest"],
+		"requires": "|Teleport|"
+	},
+	{
+		"name": "Forest - Death Defying - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Teleport|"
+	},
+	{
+		"name": "Forest - Kitty Launch - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Cat Transform| AND |Gum| AND |Jetpack|"
+	},
+	{
+		"name": "Forest - Kitty Launch - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Cat Transform| AND |Gum| AND |Jetpack|"
+	},
+	{
+		"name": "Forest - Fun Fall - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Lightboots| AND |Key| AND |Bomb| AND |Duplicat|"
+	},
+	{
+		"name": "Forest - Fun Fall - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Lightboots| AND |Key| AND |Bomb| AND |Duplicat|"
+	},
+	{
+		"name": "Forest - Jetsliding - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Jetpack| AND |Key|"
+	},
+	{
+		"name": "Forest - Floating - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Teleport| AND |Lightboots| AND |Heavy Metal|"
+	},
+	{
+		"name": "Forest - Floating - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest"],
+		"requires": "|Teleport| AND |Lightboots| AND |Heavy Metal|"
+	},
+	{
+		"name": "Forest - Bombs Away - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest"],
+		"requires": "|Jetpack| AND |Bomb| AND |Gum|"
+	},
+	{
+		"name": "Forest - Bombs Away - Fish",
+		"region": "Forest",
+		"category": ["Collectible", "Fish", "Forest"],
+		"requires": "|Jetpack| AND |Bomb| AND |Gum|"
+	},
+	{
+		"name": "Forest - Bombs Away - Star",
+		"region": "Forest",
+		"category": ["Collectible", "Star", "Forest"],
+		"requires": "|Jetpack| AND |Bomb| AND |Gum| AND (|Teleport| OR {YamlEnabled(hard_logic)})"
+	},
+	{
+		"name": "Forest - Jungle - Pink Yarnball",
+		"region": "Forest",
+		"category": ["Collectible", "Pink Yarnball", "Forest", "Extra Level"],
+		"requires": "|Jungle Unlock| AND |Bomb| AND |Duplicat| AND |Cat Transform| AND |Gum| AND |Key|"
+	},
+	{
+		"name": "Forest - Jungle - Coin",
+		"region": "Forest",
+		"category": ["Collectible", "Coin", "Forest", "Extra Level"],
+		"requires": "|Jungle Unlock| AND |Bomb| AND |Duplicat| AND |Cat Transform| AND |Gum| AND |Key|"
+	},
+	{
+		"name": "Caves - Parachute Glide - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Jetpack| AND |Parachute| AND |Teleport|"
+	},
+	{
+		"name": "Caves - Parachute Glide - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Jetpack| AND |Parachute| AND |Teleport|"
+	},
+	{
+		"name": "Caves - Parachute Glide - Vending Machine",
+		"region": "Caves",
+		"category": ["Collectible", "Vending Machine", "Caves"],
+		"requires": "|Jetpack| AND |Parachute| AND |Teleport|"
+	},
+	{
+		"name": "Caves - Spooky Bombs - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Ghost| AND |Bomb| AND |Teleport| AND |Jetpack|"
+	},
+	{
+		"name": "Caves - Spooky Bombs - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Ghost| AND |Bomb| AND |Teleport| AND |Jetpack|"
+	},
+	{
+		"name": "Caves - Recall - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Ghost| AND |Teleport| AND |Jetpack|"
+	},
+	{
+		"name": "Caves - Recall - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Ghost| AND |Teleport| AND |Jetpack|"
+	},
+	{
+		"name": "Caves - Mining - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Uppercat|"
+	},
+	{
+		"name": "Caves - Mining - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Uppercat|"
+	},
+	{
+		"name": "Caves - Shooting Star - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Shooting Star| AND |Ghost|"
+	},
+	{
+		"name": "Caves - Shooting Star - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Shooting Star| AND |Ghost| AND |Jetpack|"
+	},
+	{
+		"name": "Caves - Going for a Ride - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Duplicat| AND |Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Caves - Going for a Ride - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Duplicat| AND |Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Caves - Going for a Ride - Postcard",
+		"region": "Caves",
+		"category": ["Collectible", "Postcard", "Caves"],
+		"requires": "|Duplicat| AND |Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Caves - Chain Reactions - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Uppercat| AND |Key| AND |Bomb| AND |Teleport|"
+	},
+	{
+		"name": "Caves - Chain Reactions - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Uppercat| AND |Key| AND |Bomb| AND |Teleport|"
+	},
+	{
+		"name": "Caves - Chain Reactions - Fish",
+		"region": "Caves",
+		"category": ["Collectible", "Fish", "Caves"],
+		"requires": "|Uppercat| AND |Key| AND |Bomb| AND |Teleport|"
+	},
+	{
+		"name": "Caves - Kitty Gunner - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Cat Transform| AND |Gun|"
+	},
+	{
+		"name": "Caves - Kitty Gunner - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Cat Transform| AND |Gun|"
+	},
+	{
+		"name": "Caves - Parachute Descent - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Cat Transform| AND |Parachute| AND |Teleport| AND |Key|"
+	},
+	{
+		"name": "Caves - Parachute Descent - Fish",
+		"region": "Caves",
+		"category": ["Collectible", "Fish", "Caves"],
+		"requires": "|Cat Transform| AND |Parachute| AND |Teleport| AND |Key|"
+	},
+	{
+		"name": "Caves - Parachute Descent - Star",
+		"region": "Caves",
+		"category": ["Collectible", "Star", "Caves"],
+		"requires": "|Cat Transform| AND |Parachute| AND |Teleport| AND |Key|"
+	},
+	{
+		"name": "Caves - Combo - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Uppercat|"
+	},
+	{
+		"name": "Caves - Combo - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Uppercat|"
+	},
+	{
+		"name": "Caves - Spike Pit - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Teleport| AND |Jetpack|"
+	},
+	{
+		"name": "Caves - Spike Pit - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Teleport| AND |Jetpack|"
+	},
+	{
+		"name": "Caves - Spike Pit - Black Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Black Yarnball", "Caves"],
+		"requires": "|Teleport| AND |Jetpack| AND |Gum|"
+	},
+	{
+		"name": "Caves - Weave - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Shooting Star| AND |Key| AND |Parachute|"
+	},
+	{
+		"name": "Caves - Weave - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Shooting Star| AND |Key| AND |Parachute|"
+	},
+	{
+		"name": "Caves - Weave - Mirror",
+		"region": "Caves",
+		"category": ["Collectible", "Shop Item Unlock", "Caves"],
+		"requires": "|Shooting Star| AND |Key| AND |Parachute|"
+	},
+	{
+		"name": "Caves - Cat Golf - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Bomb| AND |Gum|"
+	},
+	{
+		"name": "Caves - Cat Golf - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Bomb| AND |Gum|"
+	},
+	{
+		"name": "Caves - Iron Cat - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Cat Transform| AND |Bomb| AND |Heavy Metal|"
+	},
+	{
+		"name": "Caves - Iron Cat - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Cat Transform| AND |Bomb| AND |Heavy Metal|"
+	},
+	{
+		"name": "Caves - Spooky Cat - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Cat Transform| AND |Lightboots| AND |Ghost|"
+	},
+	{
+		"name": "Caves - Spooky Cat - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Cat Transform| AND |Lightboots| AND |Ghost|"
+	},
+	{
+		"name": "Caves - Wingcats - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Cat Transform| AND |Wings|"
+	},
+	{
+		"name": "Caves - Wingcats - Coin",
+		"region": "Caves",
+		"category": ["Collectible", "Coin", "Caves"],
+		"requires": "|Cat Transform| AND |Wings|"
+	},
+	{
+		"name": "Caves - Malice Cat - Pink Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Pink Yarnball", "Caves"],
+		"requires": "|Malice Cat (Level) Unlock| AND |Anchor| AND |Bomb|"
+	},
+	{
+		"name": "Caves - Malice Cat - Play as Malice Cat",
+		"region": "Caves",
+		"category": ["Collectible", "Shop Item Unlock", "Caves"],
+		"requires": "|Malice Cat (Level) Unlock| AND |Anchor| AND |Bomb|"
+	},
+	{
+		"name": "Caves - Malice Cat - Black Yarnball",
+		"region": "Caves",
+		"category": ["Collectible", "Black Yarnball", "Caves"],
+		"requires": "|Malice Cat (Level) Unlock| AND |Anchor| AND |Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Mountains - Star Climber - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Shooting Star| AND |Ghost|"
+	},
+	{
+		"name": "Mountains - Star Climber - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Shooting Star| AND |Ghost|"
+	},
+	{
+		"name": "Mountains - Star Climber - Fish",
+		"region": "Mountains",
+		"category": ["Collectible", "Fish", "Mountains"],
+		"requires": "|Shooting Star| AND |Ghost| AND |Weather Wand|"
+	},
+	{
+		"name": "Mountains - Infiltration - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Uppercat| AND |Teleport| AND |Jetpack| AND |Ghost|"
+	},
+	{
+		"name": "Mountains - Infiltration - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Uppercat| AND |Teleport| AND |Jetpack| AND |Ghost|"
+	},
+	{
+		"name": "Mountains - Bouncy Boots - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Gum| AND |Lightboots|"
+	},
+	{
+		"name": "Mountains - Bouncy Boots - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Gum| AND |Lightboots|"
+	},
+	{
+		"name": "Mountains - Spiky Kick - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Shooting Star| AND |Uppercat| AND |Gum| AND |Key|"
+	},
+	{
+		"name": "Mountains - Spiky Kick - Star",
+		"region": "Mountains",
+		"category": ["Collectible", "Star", "Mountains"],
+		"requires": "|Shooting Star| AND |Uppercat| AND |Gum| AND |Key|"
+	},
+	{
+		"name": "Mountains - Spiky Kick - Fish",
+		"region": "Mountains",
+		"category": ["Collectible", "Fish", "Mountains"],
+		"requires": "|Shooting Star| AND |Uppercat| AND |Gum| AND |Key|"
+	},
+	{
+		"name": "Mountains - Gravity - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Flip Gravity|"
+	},
+	{
+		"name": "Mountains - Gravity - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Flip Gravity|"
+	},
+	{
+		"name": "Mountains - Gravity - Black Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Black Yarnball", "Mountains"],
+		"requires": "|Flip Gravity| AND |Save States|"
+	},
+	{
+		"name": "Mountains - Phased Out - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Ghost| AND |Uppercat|"
+	},
+	{
+		"name": "Mountains - Phased Out - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Ghost| AND |Uppercat|"
+	},
+	{
+		"name": "Mountains - Cat Bus - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Duplicat| AND |Bomb| AND |Heavy Metal| AND |Teleport|"
+	},
+	{
+		"name": "Mountains - Cat Bus - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Duplicat| AND |Bomb| AND |Heavy Metal| AND |Teleport|"
+	},
+	{
+		"name": "Mountains - Multipurpose - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Teleport|"
+	},
+	{
+		"name": "Mountains - Multipurpose - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Teleport|"
+	},
+	{
+		"name": "Mountains - Up and Down - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Flip Gravity| AND |Jetpack|"
+	},
+	{
+		"name": "Mountains - Up and Down - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Flip Gravity| AND |Jetpack|"
+	},
+	{
+		"name": "Mountains - How to Slam - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Anchor| AND |Jetpack| AND |Ghost|"
+	},
+	{
+		"name": "Mountains - How to Slam - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Anchor| AND |Jetpack| AND |Ghost|"
+	},
+	{
+		"name": "Mountains - How to Slam - Weather Wand",
+		"region": "Mountains",
+		"category": ["Collectible", "Shop Item Unlock", "Mountains"],
+		"requires": "|Anchor| AND |Jetpack| AND |Ghost|"
+	},
+	{
+		"name": "Mountains - Thick Skulled - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Bomb| AND |Lightboots| AND |Gum| AND |Duplicat|"
+	},
+	{
+		"name": "Mountains - Thick Skulled - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Bomb| AND |Lightboots| AND |Gum| AND |Duplicat|"
+	},
+	{
+		"name": "Mountains - Golden Path - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Mountains - Golden Path - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Mountains - Golden Path - Postcard",
+		"region": "Mountains",
+		"category": ["Collectible", "Postcard", "Mountains"],
+		"requires": "|Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Mountains - Fish Launcher - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Fish Launcher|"
+	},
+	{
+		"name": "Mountains - Fish Launcher - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains"],
+		"requires": "|Fish Launcher|"
+	},
+	{
+		"name": "Mountains - Hitting the Breaks - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Cat Transform| AND |Flip Gravity| AND |Gum|"
+	},
+	{
+		"name": "Mountains - Wet Behind the Ears - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains"],
+		"requires": "|Flip Gravity| AND |Shooting Star|"
+	},
+	{
+		"name": "Mountains - Wet Behind the Ears - Vending Machine",
+		"region": "Mountains",
+		"category": ["Collectible", "Vending Machine", "Mountains"],
+		"requires": "|Flip Gravity| AND |Shooting Star|"
+	},
+	{
+		"name": "Mountains - Speedy Sledding - Pink Yarnball",
+		"region": "Mountains",
+		"category": ["Collectible", "Pink Yarnball", "Mountains", "Extra Level"],
+		"requires": "|Speedy Sledding Unlock| AND |Sled| AND |Jetpack| AND |Teleport| AND |Shooting Star| AND |Ghost| AND |Anchor| AND |Parachute| AND |Gum| AND |Fish Launcher|"
+	},
+	{
+		"name": "Mountains - Speedy Sledding - Coin",
+		"region": "Mountains",
+		"category": ["Collectible", "Coin", "Mountains", "Extra Level"],
+		"requires": "|Speedy Sledding Unlock| AND |Sled| AND |Jetpack| AND |Teleport| AND |Shooting Star| AND |Ghost| AND |Anchor| AND |Parachute| AND |Gum| AND |Fish Launcher|"
+	},
+	{
+		"name": "Mountains - Speedy Sledding - Gold Ribbon",
+		"region": "Mountains",
+		"category": ["Collectible", "Shop Item Unlock", "Mountains", "Extra Level"],
+		"requires": "|Speedy Sledding Unlock| AND |Sled| AND |Jetpack| AND |Teleport| AND |Shooting Star| AND |Ghost| AND |Anchor| AND |Parachute| AND |Gum| AND |Fish Launcher| AND |Challenge Ghosts|"
+	},
+	{
+		"name": "Sky - Playing Catch - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Duplicat| AND |Parachute| AND |Key| AND |Jetpack|"
+	},
+	{
+		"name": "Sky - Playing Catch - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Duplicat| AND |Parachute| AND |Key| AND |Jetpack|"
+	},
+	{
+		"name": "Sky - Playing Catch - Postcard",
+		"region": "Sky",
+		"category": ["Collectible", "Postcard", "Sky"],
+		"requires": "|Duplicat| AND |Parachute| AND |Key| AND |Jetpack|"
+	},
+	{
+		"name": "Sky - Double Punch - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Uppercat| AND |Teleport| AND |Key| AND |Lightboots|"
+	},
+	{
+		"name": "Sky - Markscatship - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Gun| AND |Flip Gravity|"
+	},
+	{
+		"name": "Sky - Markscatship - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Gun| AND |Flip Gravity|"
+	},
+	{
+		"name": "Sky - Slam Cancel - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Shooting Star| AND |Anchor|"
+	},
+	{
+		"name": "Sky - Slam Cancel - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Shooting Star| AND |Anchor|"
+	},
+	{
+		"name": "Sky - Bombs and Boots - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Lightboots| AND |Bomb| AND |Teleport|"
+	},
+	{
+		"name": "Sky - Bombs and Boots - Star",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Lightboots| AND |Bomb| AND |Teleport|"
+	},
+	{
+		"name": "Sky - Bad Bridge Design - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Jetpack| AND |Gum| AND |Teleport|"
+	},
+	{
+		"name": "Sky - Bad Bridge Design - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Jetpack| AND |Gum| AND |Teleport|"
+	},
+	{
+		"name": "Sky - Back in Time Juice - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Jetpack| AND |Back in Time Juice|"
+	},
+	{
+		"name": "Sky - Back in Time Juice - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Jetpack| AND |Back in Time Juice|"
+	},
+	{
+		"name": "Sky - Kitty Cavalry - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Cat Transform| AND |Heavy Metal| AND |Key|"
+	},
+	{
+		"name": "Sky - Kitty Cavalry - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Cat Transform| AND |Heavy Metal| AND |Key|"
+	},
+	{
+		"name": "Sky - Trap Shooting - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Shooting Star| AND |Magic Wand|"
+	},
+	{
+		"name": "Sky - Trap Shooting - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Shooting Star| AND |Magic Wand|"
+	},
+	{
+		"name": "Sky - Gratuitous Explosions - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Duplicat| AND |Jetpack| AND |Gun|"
+	},
+	{
+		"name": "Sky - Gratuitous Explosions - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Duplicat| AND |Jetpack| AND |Gun|"
+	},
+	{
+		"name": "Sky - Abracatdabra - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Magic Wand|"
+	},
+	{
+		"name": "Sky - Abracatdabra - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Magic Wand|"
+	},
+	{
+		"name": "Sky - Flippy Tower - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Flip Gravity|"
+	},
+	{
+		"name": "Sky - Flippy Tower - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Flip Gravity|"
+	},
+	{
+		"name": "Sky - Flippy Tower - Airship",
+		"region": "Sky",
+		"category": ["Collectible", "Shop Item Unlock", "Sky"],
+		"requires": "|Flip Gravity| AND |Shooting Star|"
+	},
+	{
+		"name": "Sky - Cat Blaster - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Duplicat| AND |Fish Launcher|"
+	},
+	{
+		"name": "Sky - Ghost Bounce - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Gum| AND |Lightboots| AND |Ghost|"
+	},
+	{
+		"name": "Sky - Ghost Bounce - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Gum| AND |Lightboots| AND |Ghost| AND |Teleport|"
+	},
+	{
+		"name": "Sky - Ghost Bounce - Vending Machine",
+		"region": "Sky",
+		"category": ["Collectible", "Vending Machine", "Sky"],
+		"requires": "|Gum| AND |Lightboots| AND |Ghost|"
+	},
+	{
+		"name": "Sky - Springy Slam - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Gum| AND |Anchor| AND |Key|"
+	},
+	{
+		"name": "Sky - Springy Slam - Coin",
+		"region": "Sky",
+		"category": ["Collectible", "Coin", "Sky"],
+		"requires": "|Gum| AND |Anchor| AND |Key|"
+	},
+	{
+		"name": "Sky - Blasting Buddies - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Duplicat| AND |Wings| AND |Bomb|"
+	},
+	{
+		"name": "Sky - Blasting Buddies - Fish",
+		"region": "Sky",
+		"category": ["Collectible", "Fish", "Sky"],
+		"requires": "|Duplicat| AND |Wings| AND |Bomb|"
+	},
+	{
+		"name": "Sky - Blasting Buddies - Black Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Black Yarnball", "Sky"],
+		"requires": "|Duplicat| AND |Wings| AND |Bomb| AND |Shooting Star| AND |Save States|"
+	},
+	{
+		"name": "Sky - Fireworks - Pink Yarnball",
+		"region": "Sky",
+		"category": ["Collectible", "Pink Yarnball", "Sky"],
+		"requires": "|Fireworks Unlock|"
+	},
+	{
+		"name": "Sky - Fireworks - Moonwalk",
+		"region": "Sky",
+		"category": ["Collectible", "Moonwalk", "Sky"],
+		"requires": "|Fireworks Unlock|"
+	},
+	{
+		"name": "Gallery - Carry - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Duplicat|"
+	},
+	{
+		"name": "Gallery - Carry - Fish",
+		"region": "Gallery",
+		"category": ["Collectible", "Fish", "Gallery"],
+		"requires": "|Duplicat|"
+	},
+	{
+		"name": "Gallery - Carry - Star",
+		"region": "Gallery",
+		"category": ["Collectible", "Star", "Gallery"],
+		"requires": "|Duplicat| AND |Lightboots|"
+	},
+	{
+		"name": "Gallery - Sticky Paw - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Sticky Paw|"
+	},
+	{
+		"name": "Gallery - Sticky Paw - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Sticky Paw|"
+	},
+	{
+		"name": "Gallery - Ghost World - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Ghost| AND |Jetpack| AND ( (|Lightboots| AND |Camera|) OR |Uppercat| )"
+	},
+	{
+		"name": "Gallery - Ghost World - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery"],
+		"requires": "|Ghost| AND |Jetpack| AND |Uppercat|"
+	},
+	{
+		"name": "Gallery - Ghost World - Fish",
+		"region": "Gallery",
+		"category": ["Collectible", "Fish", "Gallery"],
+		"requires": "|Ghost| AND |Jetpack| AND |Lightboots| AND (|Camera| OR |Uppercat|)"
+	},
+	{
+		"name": "Gallery - Ghost World - Black Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Black Yarnball", "Gallery"],
+		"requires": "|Ghost| AND |Jetpack| AND |Camera| AND |Lightboots|"
+	},
+	{
+		"name": "Gallery - Ghost World - Play Dead",
+		"region": "Gallery",
+		"category": ["Collectible", "Shop Item Unlock", "Gallery"],
+		"requires": "|Ghost| AND |Jetpack| AND |Camera| AND |Lightboots|"
+	},
+	{
+		"name": "Gallery - Sacrifice - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Bomb| AND |Uppercat| AND |Duplicat|"
+	},
+	{
+		"name": "Gallery - Sacrifice - Black Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Black Yarnball", "Gallery"],
+		"requires": "|Bomb| AND |Uppercat| AND |Duplicat|"
+	},
+	{
+		"name": "Gallery - Sacrifice - Book of Wailing Souls",
+		"region": "Gallery",
+		"category": ["Collectible", "Shop Item Unlock", "Gallery"],
+		"requires": "|Bomb| AND |Uppercat| AND |Duplicat|"
+	},
+	{
+		"name": "Gallery - Super Punch - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Lightboots| AND |Uppercat| AND |Duplicat|"
+	},
+	{
+		"name": "Gallery - Super Punch - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery"],
+		"requires": "|Lightboots| AND |Uppercat| AND |Duplicat|"
+	},
+	{
+		"name": "Gallery - Super Punch - Fish",
+		"region": "Gallery",
+		"category": ["Collectible", "Fish", "Gallery"],
+		"requires": "|Lightboots| AND |Uppercat| AND |Duplicat|"
+	},
+	{
+		"name": "Gallery - Super Punch - Black Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Lightboots| AND |Uppercat| AND |Duplicat| AND |Save States|"
+	},
+	{
+		"name": "Gallery - Heavy Fall - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Flip Gravity| AND |Magic Wand| AND |Sticky Paw|"
+	},
+	{
+		"name": "Gallery - Superfly - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Gum| AND |Fish Launcher| AND |Parachute| AND |Wings|"
+	},
+	{
+		"name": "Gallery - Superfly - Vending Machine",
+		"region": "Gallery",
+		"category": ["Collectible", "Vending Machine", "Gallery"],
+		"requires": "|Gum| AND |Fish Launcher| AND |Parachute| AND |Wings|"
+	},
+	{
+		"name": "Gallery - Superfly - Fish",
+		"region": "Gallery",
+		"category": ["Collectible", "Fish", "Gallery"],
+		"requires": "|Gum| AND |Fish Launcher| AND |Parachute| AND |Wings|"
+	},
+	{
+		"name": "Gallery - Kitty Climbers - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Cat Transform| AND |Duplicat|"
+	},
+	{
+		"name": "Gallery - Kitty Climbers - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery"],
+		"requires": "|Cat Transform| AND |Duplicat|"
+	},
+	{
+		"name": "Gallery - Kitty Climbers - Cat Game",
+		"region": "Gallery",
+		"category": ["Collectible", "Shop Item Unlock", "Gallery"],
+		"requires": "|Cat Transform| AND |Duplicat|"
+	},
+	{
+		"name": "Gallery - Light Boost - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Shooting Star| AND |Lightboots|"
+	},
+	{
+		"name": "Gallery - Light Boost - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery"],
+		"requires": "|Shooting Star| AND |Lightboots|"
+	},
+	{
+		"name": "Gallery - Light Boost - Postcard",
+		"region": "Gallery",
+		"category": ["Collectible", "Postcard", "Gallery"],
+		"requires": "|Shooting Star| AND |Lightboots|"
+	},
+	{
+		"name": "Gallery - Cat Slam - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Cat Transform| AND |Anchor| AND |Wings|"
+	},
+	{
+		"name": "Gallery - Cat Slam - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery"],
+		"requires": "|Cat Transform| AND |Anchor| AND |Wings|"
+	},
+	{
+		"name": "Gallery - Do the Flip - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Flip Gravity| AND |Teleport| AND |Lightboots|"
+	},
+	{
+		"name": "Gallery - Slipstream Key - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Back in Time Juice| AND |Key| AND |Jetpack|"
+	},
+	{
+		"name": "Gallery - Slipstream Key - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery"],
+		"requires": "|Back in Time Juice| AND |Key| AND |Jetpack|"
+	},
+	{
+		"name": "Gallery - Slipstream Key - Fish",
+		"region": "Gallery",
+		"category": ["Collectible", "Fish", "Gallery"],
+		"requires": "|Back in Time Juice| AND |Key| AND |Jetpack|"
+	},
+	{
+		"name": "Gallery - Run and Gun - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Cat Transform| AND |Gun|"
+	},
+	{
+		"name": "Gallery - Run and Gun - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery"],
+		"requires": "|Cat Transform| AND |Gun|"
+	},
+	{
+		"name": "Gallery - Run and Gun - Black Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Cat Transform| AND |Gun| AND |Jetpack| AND |Save States|"
+	},
+	{
+		"name": "Gallery - Ghost Star - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Shooting Star| AND |Ghost|"
+	},
+	{
+		"name": "Gallery - Ghost Star - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery"],
+		"requires": "|Shooting Star| AND |Ghost|"
+	},
+	{
+		"name": "Gallery - The Pit - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Teleport| AND |Back in Time Juice| AND |Lightboots| AND |Key|"
+	},
+	{
+		"name": "Gallery - The Pit - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery"],
+		"requires": "|Teleport| AND |Back in Time Juice| AND |Lightboots| AND |Key|"
+	},
+	{
+		"name": "Gallery - Elevation - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery"],
+		"requires": "|Magic Wand| AND |Key| AND |Gum|"
+	},
+	{
+		"name": "Gallery - Elevation - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery"],
+		"requires": "|Magic Wand| AND |Key| AND |Gum|"
+	},
+	{
+		"name": "Gallery - Hall of Artifacts - Pink Yarnball",
+		"region": "Gallery",
+		"category": ["Collectible", "Pink Yarnball", "Gallery", "Extra Level"],
+		"requires": "|Hall of Artifacts Unlock| AND |Key| AND |Double Jump| AND |Wall Jump| AND |Immunity Frames| AND |Dash Attack|"
+	},
+	{
+		"name": "Gallery - Hall of Artifacts - Coin",
+		"region": "Gallery",
+		"category": ["Collectible", "Coin", "Gallery", "Extra Level"],
+		"requires": "|Hall of Artifacts Unlock| AND |Key| AND |Double Jump| AND |Wall Jump| AND |Immunity Frames| AND |Dash Attack|"
+	},
+	{
+		"name": "Space - Lockbox - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Magic Wand| AND |Gun| AND |Heavy Metal|"
+	},
+	{
+		"name": "Space - Lockbox - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Magic Wand| AND |Gun| AND |Heavy Metal|"
+	},
+	{
+		"name": "Space - Double Pressure - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Bomb| AND |Duplicat|"
+	},
+	{
+		"name": "Space - Double Pressure - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Bomb| AND |Duplicat| AND |Gun|"
+	},
+	{
+		"name": "Space - Double Pressure - Postcard",
+		"region": "Space",
+		"category": ["Collectible", "Postcard", "Space"],
+		"requires": "|Bomb| AND |Duplicat| AND |Gun| AND |Jetpack|"
+	},
+	{
+		"name": "Space - Cat Attack - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Cat Transform| AND |Fish Launcher| AND |Flip Gravity|"
+	},
+	{
+		"name": "Space - Cat Attack - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Cat Transform| AND |Fish Launcher| AND |Flip Gravity|"
+	},
+	{
+		"name": "Space - Moon Jump - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Cat Transform| AND |Flip Gravity|"
+	},
+	{
+		"name": "Space - Moon Jump - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Cat Transform| AND |Flip Gravity|"
+	},
+	{
+		"name": "Space - Moon Jump - Fish",
+		"region": "Space",
+		"category": ["Collectible", "Fish", "Space"],
+		"requires": "|Cat Transform| AND |Flip Gravity|"
+	},
+	{
+		"name": "Space - Switch and Slam - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Anchor| AND |Flip Gravity| AND |Wings|"
+	},
+	{
+		"name": "Space - Switch and Slam - Star",
+		"region": "Space",
+		"category": ["Collectible", "Star", "Space"],
+		"requires": "|Anchor| AND |Flip Gravity| AND |Wings|"
+	},
+	{
+		"name": "Space - Jethook - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Jetpack| AND |Sticky Paw|"
+	},
+	{
+		"name": "Space - Jethook - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Jetpack| AND |Sticky Paw|"
+	},
+	{
+		"name": "Space - Sippy Ghost - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Ghost| AND |Back in Time Juice| AND |Bomb| AND |Key|"
+	},
+	{
+		"name": "Space - Sippy Ghost - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Ghost| AND |Back in Time Juice| AND |Bomb| AND |Key|"
+	},
+	{
+		"name": "Space - Traveling Wave - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Ghost| AND |Back in Time Juice| AND |Bomb| AND |Key|"
+	},
+	{
+		"name": "Space - Traveling Wave - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Duplicat| AND |Bomb| AND |Gum|"
+	},
+	{
+		"name": "Space - Wing Tricks - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Shooting Star| AND |Wings| AND |Flip Gravity| AND |Key|"
+	},
+	{
+		"name": "Space - Wing Tricks - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Shooting Star| AND |Wings| AND |Flip Gravity| AND |Key|"
+	},
+	{
+		"name": "Space - Wing Tricks - Vending Machine",
+		"region": "Space",
+		"category": ["Collectible", "Vending Machine", "Space"],
+		"requires": "|Shooting Star| AND |Wings| AND |Flip Gravity| AND |Key| AND |Heavy Metal|"
+	},
+	{
+		"name": "Space - Water Hazard - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Heavy Metal| AND |Cat Transform| AND |Jetpack| AND |Key|"
+	},
+	{
+		"name": "Space - Trick Shot - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Heavy Metal| AND |Teleport| AND |Fish Launcher|"
+	},
+	{
+		"name": "Space - Trick Shot - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Heavy Metal| AND |Teleport| AND |Fish Launcher|"
+	},
+	{
+		"name": "Space - Semislam - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Anchor| AND (|Shooting Star| OR |Jetpack|)"
+	},
+	{
+		"name": "Space - Semislam - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Anchor| AND (|Shooting Star| OR (|Jetpack| AND {YamlEnabled(hard_logic)}))"
+	},
+	{
+		"name": "Space - Semislam - Neutron Star",
+		"region": "Space",
+		"category": ["Collectible", "Shop Item Unlock", "Space"],
+		"requires": "|Anchor| AND |Shooting Star| AND |Jetpack|"
+	},
+	{
+		"name": "Space - Parachute Peril - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Parachute| AND |Shooting Star| AND |Uppercat|"
+	},
+	{
+		"name": "Space - Quickshot - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Jetpack| AND |Sticky Paw| AND |Uppercat|"
+	},
+	{
+		"name": "Space - Quickshot - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Jetpack| AND |Sticky Paw| AND |Uppercat| AND |Key| AND |Back in Time Juice|"
+	},
+	{
+		"name": "Space - Quickshot - Black Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Black Yarnball", "Space"],
+		"requires": "|Jetpack| AND |Sticky Paw| AND |Uppercat| AND |Key| AND |Back in Time Juice| AND |Save States|"
+	},
+	{
+		"name": "Space - Spooky Launch - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Ghost| AND |Sticky Paw|"
+	},
+	{
+		"name": "Space - Spooky Launch - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space"],
+		"requires": "|Ghost| AND |Sticky Paw|"
+	},
+	{
+		"name": "Space - Spooky Launch - Fish",
+		"region": "Space",
+		"category": ["Collectible", "Fish", "Space"],
+		"requires": "|Ghost| AND |Sticky Paw|"
+	},
+	{
+		"name": "Space - Triple Threat - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space"],
+		"requires": "|Shooting Star| AND |Back in Time Juice| AND |Key|"
+	},
+	{
+		"name": "Space - Deep Space - Pink Yarnball",
+		"region": "Space",
+		"category": ["Collectible", "Pink Yarnball", "Space", "Extra Level"],
+		"requires": "|Deep Space Unlock| AND |Magic Wand| AND |Uppercat| AND |Teleport| AND |Lightboots|"
+	},
+	{
+		"name": "Space - Deep Space - Coin",
+		"region": "Space",
+		"category": ["Collectible", "Coin", "Space", "Extra Level"],
+		"requires": "|Deep Space Unlock| AND |Magic Wand| AND |Uppercat| AND |Teleport| AND |Lightboots|"
+	},
+	{
+		"name": "Infinity - The Sky is Falling - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Gum| AND |Jetpack| AND |Ghost|"
+	},
+	{
+		"name": "Infinity - The Sky is Falling - Fish",
+		"region": "Infinity",
+		"category": ["Collectible", "Fish", "Infinity"],
+		"requires": "|Gum| AND |Jetpack| AND |Ghost|"
+	},
+	{
+		"name": "Infinity - The Sky is Falling - Coin",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Gum| AND |Jetpack| AND |Ghost|"
+	},
+	{
+		"name": "Infinity - The Sky is Falling - Postcard",
+		"region": "Infinity",
+		"category": ["Collectible", "Postcard", "Infinity"],
+		"requires": "|Gum| AND |Jetpack| AND |Ghost|"
+	},
+	{
+		"name": "Infinity - Magicat Adventures - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Duplicat| AND |Magic Wand|"
+	},
+	{
+		"name": "Infinity - Magicat Adventures - Coin",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Duplicat| AND |Magic Wand|"
+	},
+	{
+		"name": "Infinity - The Key to Escape - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Key| AND |Teleport| AND |Gun| AND |Fish Launcher|"
+	},
+	{
+		"name": "Infinity - The Key to Escape - Coin",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Key| AND |Teleport| AND |Gun| AND |Fish Launcher|"
+	},
+	{
+		"name": "Infinity - The Key to Escape - Black Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Black Yarnball", "Infinity"],
+		"requires": "|Key| AND |Teleport| AND |Gun| AND |Fish Launcher| AND |Save States|"
+	},
+	{
+		"name": "Infinity - Future Cat - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Bomb| AND |Cat Transform| AND |Back in Time Juice|"
+	},
+	{
+		"name": "Infinity - Future Cat - Fish",
+		"region": "Infinity",
+		"category": ["Collectible", "Fish", "Infinity"],
+		"requires": "|Bomb| AND |Cat Transform| AND |Back in Time Juice|"
+	},
+	{
+		"name": "Infinity - Future Cat - Coin",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Bomb| AND |Cat Transform| AND |Back in Time Juice|"
+	},
+	{
+		"name": "Infinity - Double Time - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Duplicat| AND |Fish Launcher| AND |Back in Time Juice| AND (|Lightboots| OR {YamlEnabled(hard_logic)})"
+	},
+	{
+		"name": "Infinity - Double Time - Star",
+		"region": "Infinity",
+		"category": ["Collectible", "Star", "Infinity"],
+		"requires": "|Duplicat| AND |Fish Launcher| AND |Back in Time Juice| AND (|Lightboots| OR {YamlEnabled(hard_logic)}) AND |Key|"
+	},
+	{
+		"name": "Infinity - Hall of Mirrors - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Shooting Star| AND |Flip Gravity| AND |Back in Time Juice| AND |Key| AND |Ghost|"
+	},
+	{
+		"name": "Infinity - Hall of Mirrors - Dark Matter",
+		"region": "Infinity",
+		"category": ["Collectible", "Shop Item Unlock", "Infinity"],
+		"requires": "|Shooting Star| AND |Flip Gravity| AND |Back in Time Juice| AND |Key| AND |Ghost|"
+	},
+	{
+		"name": "Infinity - Demolition Competition - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Fish Launcher| AND |Bomb| AND |Key|"
+	},
+	{
+		"name": "Infinity - Demolition Competition - Coin",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Fish Launcher| AND |Bomb| AND |Key|"
+	},
+	{
+		"name": "Infinity - Learning to Fly - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Sticky Paw| AND |Gum| AND |Magic Wand| AND |Anchor|"
+	},
+	{
+		"name": "Infinity - Learning to Fly - Coin",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Sticky Paw| AND |Gum| AND |Magic Wand| AND |Anchor|"
+	},
+	{
+		"name": "Infinity - Learning to Fly - Black Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Black Yarnball", "Infinity"],
+		"requires": "|Sticky Paw| AND |Gum| AND |Magic Wand| AND |Anchor|"
+	},
+	{
+		"name": "Infinity - Oscillation - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Flip Gravity|"
+	},
+	{
+		"name": "Infinity - Oscillation - Coin",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Flip Gravity|"
+	},
+	{
+		"name": "Infinity - Oscillation - Fish",
+		"region": "Infinity",
+		"category": ["Collectible", "Fish", "Infinity"],
+		"requires": "|Flip Gravity| AND |Nightmare Mode|"
+	},
+	{
+		"name": "Infinity - Magic Maze - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Flip Gravity| AND |Bomb| AND |Back in Time Juice| AND |Magic Wand|"
+	},
+	{
+		"name": "Infinity - Magic Maze - Coin",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Flip Gravity| AND |Bomb| AND |Back in Time Juice| AND |Magic Wand|"
+	},
+	{
+		"name": "Infinity - Magic Maze - Fish",
+		"region": "Infinity",
+		"category": ["Collectible", "Fish", "Infinity"],
+		"requires": "|Flip Gravity| AND |Bomb| AND |Back in Time Juice| AND |Magic Wand|"
+	},
+	{
+		"name": "Infinity - Celestial Convergence - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Jetpack| AND |Shooting Star| AND |Duplicat| AND |Key|"
+	},
+	{
+		"name": "Infinity - High Grade Metal - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Heavy Metal| AND |Shooting Star| AND |Uppercat| AND |Duplicat|"
+	},
+	{
+		"name": "Infinity - High Grade Metal - Coin",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Heavy Metal| AND |Shooting Star| AND |Uppercat| AND |Duplicat|"
+	},
+	{
+		"name": "Infinity - Up in the Air - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Flip Gravity| AND |Parachute| AND |Bomb| AND |Key|"
+	},
+	{
+		"name": "Infinity - Up in the Air - Vending Machine",
+		"region": "Infinity",
+		"category": ["Collectible", "Vending Machine", "Infinity"],
+		"requires": "|Flip Gravity| AND |Parachute| AND |Bomb|"
+	},
+	{
+		"name": "Infinity - Slip and Slam - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Anchor| AND |Back in Time Juice| AND |Cat Transform| AND |Key|"
+	},
+	{
+		"name": "Infinity - Too Steep - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Lightboots| AND |Sticky Paw| AND |Magic Wand|"
+	},
+	{
+		"name": "Infinity - Too Steep - Fish",
+		"region": "Infinity",
+		"category": ["Collectible", "Fish", "Infinity"],
+		"requires": "|Lightboots| AND |Sticky Paw| AND |Magic Wand|"
+	},
+	{
+		"name": "Infinity - Ergosphere - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Jetpack| AND |Ghost| AND |Uppercat| AND |Flip Gravity|"
+	},
+	{
+		"name": "Infinity - Ergosphere - Fish",
+		"region": "Infinity",
+		"category": ["Collectible", "Fish", "Infinity"],
+		"requires": "|Jetpack| AND |Ghost| AND |Uppercat| AND |Flip Gravity|"
+	},
+	{
+		"name": "Infinity - Ergosphere - Black Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Black Yarnball", "Infinity"],
+		"requires": "|Jetpack| AND |Ghost| AND |Uppercat| AND |Flip Gravity| AND |Save States|"
+	},
+	{
+		"name": "Infinity - Event Horizon - Pink Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Pink Yarnball", "Infinity"],
+		"requires": "|Event Horizon Unlock| AND |Jetpack| AND |Gun| AND |Key| AND |Bomb| AND |Save States|"
+	},
+	{
+		"name": "Infinity - Event Horizon - Coin",
+		"region": "Infinity",
+		"category": ["Collectible", "Coin", "Infinity"],
+		"requires": "|Event Horizon Unlock| AND |Jetpack| AND |Gun| AND |Key| AND |Bomb| AND |Save States|"
+	},
+	{
+		"name": "Infinity - Tidal Forces - Black Yarnball",
+		"region": "Infinity",
+		"category": ["Collectible", "Black Yarnball", "Infinity"],
+		"requires": "|Event Horizon Unlock| AND |Cat Transform| AND |Lightboots| AND |Flip Gravity| AND |Ghost| AND |Save States|"
+	},
+	{
+		"name": "The End of Time - Pink Yarnball",
+		"region": "World Map",
+		"category": ["Collectible", "Pink Yarnball", "The End of Time"],
+		"requires": "|Lightboots| AND |Gum| AND |Teleport| AND |Key| AND |Airship|"
+	},
+	{
+		"name": "The End of Time - Cosmic Mind",
+		"region": "World Map",
+		"category": ["Collectible", "Pink Yarnball", "The End of Time"],
+		"requires": "|Lightboots| AND |Gum| AND |Teleport| AND |Key| AND |Airship|"
+	},
+	{
+		"name": "Hell - Limbo - Pink Yarnball",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Limbo Unlock| AND |Jetpack| AND |Anchor| AND |Flip Gravity| AND |Lightboots| AND |Cat Transform| AND |Wings| AND |Gum| AND |Uppercat| AND |Teleport|"
+	},
+	{
+		"name": "Hell - Limbo - Black Yarnball",
+		"region": "Hell",
+		"category": ["Collectible", "Black Yarnball", "Hell"],
+		"requires": "|Limbo Unlock| AND |Jetpack| AND |Anchor| AND |Flip Gravity| AND |Lightboots| AND |Cat Transform| AND |Wings| AND |Gum| AND |Uppercat| AND |Teleport|"
+	},
+	{
+		"name": "Hell - Lust - Pink Yarnball",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Lust Unlock| AND |Uppercat| AND |Flip Gravity| AND |Cat Transform|"
+	},
+	{
+		"name": "Hell - Gluttony - Pink Yarnball",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Gluttony Unlock| AND |Lightboots| AND |Key| AND |Gun| AND |Bomb|"
+	},
+	{
+		"name": "Hell - Gluttony - Vending Machine",
+		"region": "Hell",
+		"category": ["Collectible", "Vending Machine", "Hell"],
+		"requires": "|Gluttony Unlock| AND |Lightboots| AND |Key| AND |Gun|"
+	},
+	{
+		"name": "Hell - Greed - Pink Yarnball",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Greed Unlock| AND |Malice Coins| AND |Teleport| AND |Back in Time Juice|"
+	},
+	{
+		"name": "Hell - Anger - Pink Yarnball",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Anger Unlock| AND |Lightboots| AND |Shooting Star| AND |Ghost| AND |Flip Gravity| AND |Teleport| AND |Jetpack| AND |Uppercat| AND |Parachute| AND |Cat Transform|"
+	},
+	{
+		"name": "Hell - Heresy - Pink Yarnball",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Heresy Unlock|"
+	},
+	{
+		"name": "Hell - Violence - Pink Yarnball",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Violence Unlock| AND |Teleport| AND |Bomb| AND |Cat Transform| AND |Gum|"
+	},
+	{
+		"name": "Hell - Fraud - Pink Yarnball",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Fraud Unlock| AND |Jetpack| AND |Anchor|"
+	},
+	{
+		"name": "Hell - Fraud - Postcard",
+		"region": "Hell",
+		"category": ["Collectible", "Postcard", "Hell"],
+		"requires": "|Fraud Unlock| AND |Neutron Star|"
+	},
+	{
+		"name": "Hell - Treachery - Pink Yarnball (Defeat Malice Cat)",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Treachery Unlock| AND |Anchor| AND |Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Hell - Treachery - Black Yarnball",
+		"region": "Hell",
+		"category": ["Collectible", "Black Yarnball", "Hell"],
+		"requires": "|Treachery Unlock| AND |Anchor| AND |Bomb| AND |Jetpack|"
+	},
+	{
+		"name": "Hell - Treachery - Supreme Evil",
+		"region": "Hell",
+		"category": ["Collectible", "Supreme Evil", "Hell"],
+		"requires": "|Treachery Unlock| AND |Anchor| AND |Bomb| AND |Jetpack| AND |Book of Wailing Shadows| AND |Play as Malice Cat|"
+	},
+	{
+		"name": "Hell - Treachery - Pink Yarnball (Ghost World)",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Treachery Unlock| AND |Anchor| AND |Bomb| AND |Jetpack| AND |Camera| AND |Dolly| AND |Lightboots| AND |Cat Transform| AND |Back in Time Juice| AND |Key|"
+	},
+	{
+		"name": "Hell - Treachery - Dev Tools",
+		"region": "Hell",
+		"category": ["Collectible", "Pink Yarnball", "Hell"],
+		"requires": "|Treachery Unlock| AND |Anchor| AND |Bomb| AND |Jetpack| AND |Camera| AND |Dolly| AND |Lightboots| AND |Cat Transform| AND |Back in Time Juice| AND |Key|"
+	},
+	{
+		"name": "Dream World - Lucid Dream - Pink Yarnball",
+		"region": "Dream World",
+		"category": ["Collectible", "Pink Yarnball", "Dream World"],
+		"requires": "|Key| AND |Bomb| AND |Jetpack| AND |Duplicat| AND (|Fish Launcher| OR |Uppercat|)"
+	},
+	{
+		"name": "Dream World - Flying Dream - Pink Yarnball",
+		"region": "Dream World",
+		"category": ["Collectible", "Pink Yarnball", "Dream World"],
+		"requires": "|Cat Transform| AND |Bomb| AND |Gun| AND |Ghost| AND |Magic Wand|"
+	},
+	{
+		"name": "Dream World - Trapped Dream - Pink Yarnball",
+		"region": "Dream World",
+		"category": ["Collectible", "Pink Yarnball", "Dream World"],
+		"requires": "|Jump Pickup| AND |Key| AND |Lightboots| AND |Teleport| AND |Gum| AND |Fish Launcher|"
+	},
+	{
+		"name": "Dream World - Running Dream - Pink Yarnball",
+		"region": "Dream World",
+		"category": ["Collectible", "Pink Yarnball", "Dream World"],
+		"requires": "|Cat Transform| AND |Lightboots| AND |Gum| AND |Jetpack| AND |Back in Time Juice|"
+	},
+	{
+		"name": "Dream World - Party Dream - Pink Yarnball",
+		"region": "Dream World",
+		"category": ["Collectible", "Pink Yarnball", "Dream World"],
+		"requires": "|Save States| OR {YamlEnabled(hard_logic)}"
+	},
+	{
+		"name": "Dream World - Repeating Dream - Pink Yarnball",
+		"region": "Dream World",
+		"category": ["Collectible", "Pink Yarnball", "Dream World"],
+		"requires": "|Record Cat| AND |Key| AND |Bomb| AND |Jetpack| AND |Lightboots|"
+	},
+	{
+		"name": "Dream World - Repeating Dream - Vending Machine",
+		"region": "Dream World",
+		"category": ["Collectible", "Vending Machine", "Dream World"],
+		"requires": "|Record Cat| AND |Key| AND |Bomb| AND |Jetpack| AND |Lightboots|"
+	},
+	{
+		"name": "Dream World - Deadly Nightmare - Pink Yarnball",
+		"region": "Dream World",
+		"category": ["Collectible", "Pink Yarnball", "Dream World"],
+		"requires": "|Nightmare Mode| AND |Double Jump| AND |Wall Jump| AND |Teleport|"
+	},
+	{
+		"name": "Dream World - Deadly Nightmare - Fish",
+		"region": "Dream World",
+		"category": ["Collectible", "Fish", "Dream World"],
+		"requires": "|Nightmare Mode| AND |Double Jump| AND |Wall Jump| AND |Teleport|"
+	},
+	{
+		"name": "Dream World - Deadly Nightmare - Postcard",
+		"region": "Dream World",
+		"category": ["Collectible", "Postcard", "Dream World"],
+		"requires": "|Nightmare Mode| AND |Double Jump| AND |Wall Jump| AND |Teleport| AND |Key|"
+	},
+	{
+		"name": "Enlightenment - Dream Fragment 1 (Infinity)",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Pink Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots|"
+	},
+	{
+		"name": "Enlightenment - Dream Fragment 2 (Space)",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Pink Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost|"
+	},
+	{
+		"name": "Enlightenment - Dream Fragment 3 (Gallery)",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Pink Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost| AND |Shooting Star|"
+	},
+	{
+		"name": "Enlightenment - Dream Fragment 4 (Sky)",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Pink Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost| AND |Shooting Star| AND |Anchor| AND |Parachute|"
+	},
+	{
+		"name": "Enlightenment - Dream Fragment 5 (Mountain)",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Pink Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost| AND |Shooting Star| AND |Anchor| AND |Parachute|"
+	},
+	{
+		"name": "Enlightenment - Dream Fragment 6 (Caves)",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Pink Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost| AND |Shooting Star| AND |Anchor| AND |Parachute| AND |Teleport| AND |Jetpack|"
+	},
+	{
+		"name": "Enlightenment - Dream Fragment 7 (Forest)",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Pink Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost| AND |Shooting Star| AND |Anchor| AND |Parachute| AND |Teleport| AND |Jetpack| AND |Key|"
+	},
+	{
+		"name": "Enlightenment - Dream Fragment 8 (Grasslands)",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Pink Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost| AND |Shooting Star| AND |Anchor| AND |Parachute| AND |Teleport| AND |Jetpack| AND |Key| AND |Cat Transform|"
+	},
+	{
+		"name": "Enlightenment - Vending Machine",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Vending Machine", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost| AND |Shooting Star| AND |Anchor| AND |Parachute| AND |Teleport| AND |Jetpack| AND |Key| AND |Cat Transform| AND |Flip Gravity| AND |Supreme Evil| AND |Nightmare Mode|"
+	},
+	{
+		"name": "Enlightenment - Black Yarnball",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Black Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost| AND |Shooting Star| AND |Anchor| AND |Parachute| AND |Teleport| AND |Jetpack| AND |Key| AND |Cat Transform| AND |Flip Gravity| AND |Supreme Evil| AND |Nightmare Mode|"
+	},
+	{
+		"name": "Enlightenment - Achieve Enlightenment",
+		"place_item": ["Enlightenment Achieved"],
+		"region": "Enlightenment",
+		"victory": true,
+		"category": ["Collectible", "Black Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost| AND |Shooting Star| AND |Anchor| AND |Parachute| AND |Teleport| AND |Jetpack| AND |Key| AND |Cat Transform| AND |Save States|"
+	},
+	{
+		"name": "Enlightenment - Bad Ending",
+		"region": "Enlightenment",
+		"category": ["Collectible", "Black Yarnball", "Enlightenment"],
+		"requires": "|Duplicat| AND |Back in Time Juice| AND |Lightboots| AND |Gum| AND |Sticky Paw| AND |Ghost| AND |Shooting Star| AND |Anchor| AND |Parachute| AND |Teleport| AND |Jetpack| AND |Key| AND |Cat Transform| AND |Supreme Evil| AND |Wings| AND |Double Jump| AND |Wall Jump| AND ((|Flip Gravity| AND |Nightmare Mode|) OR (|Save States|))"
+	}
+]
