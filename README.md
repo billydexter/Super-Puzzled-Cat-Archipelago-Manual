@@ -1,4 +1,4 @@
-# Super-Puzzled-Cat-Archipelago-Manual
+# Super Puzzled Cat Archipelago Manual
 Archipelago Manual implementation for Super Puzzled Cat.
 
 Be careful, this page has spoilers for the game! I strongly recommend playing the game and clearing it 100% first yourself before looking through this!
